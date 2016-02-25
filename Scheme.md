@@ -1,5 +1,10 @@
 The scheme determines how a document is supposed to be annotated. ...
 
+# Manage Your Schemes
+[[images/DiscAnno_Schemes_Overview.png]]
+
+Simply manage your created schemes. You can add further schemes, view or delete them. If the scheme is still used by a project, the delete action is not possible and the symbol is greyed out.
+
 # GUI Scheme Builder
 You have additionally the possibility to create the scheme with the built-in scheme builder:
 [[images/DiscAnno_GUI_Scheme_Builder.png]]
