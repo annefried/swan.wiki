@@ -2,7 +2,9 @@ The scheme determines how a document is supposed to be annotated. ...
 
 # GUI Scheme Builder
 You have additionally the possibility to create the scheme with the built-in scheme builder:
+[[images/DiscAnno_GUI_Scheme_Builder.png]]
 
+With the scheme builder you can modify a new scheme from already uploaded schemes or upload a scheme and modify it.
 
 # Format
 There are two supported file formats: JSON and XML. They follow the this structure:
