@@ -40,7 +40,7 @@ There are two supported file formats: JSON and XML. They follow the this structu
       {  
          "name": "LinkSetName",
          "startType":"TargetType", // reference TargetType
-         "endType":"TargetType", // TargetType
+         "endType":"TargetType", // reference TargetType
          "allowUnlabeledLinks":false, // or false
          "linkLabels":[  
             "LinkLabel",
@@ -88,7 +88,7 @@ There are two supported file formats: JSON and XML. They follow the this structu
          ]
       },
       {  
-         "name":"SituationEntityType2",
+         "name":"SituationEntityType3",
          "exclusive":false,
          "appliesToTargetTypes":[  
             "passage"
@@ -124,16 +124,6 @@ There are two supported file formats: JSON and XML. They follow the this structu
       },
       {  
          "startType":"verb",
-         "endType":"verb",
-         "allowUnlabeledLinks":false,
-         "linkLabels":[  
-            "brown",
-            "yellow",
-            "red"
-         ]
-      },
-      {  
-         "startType":"verb",
          "endType":"passage",
          "allowUnlabeledLinks":true,
          "linkLabels":[  
@@ -148,10 +138,125 @@ There are two supported file formats: JSON and XML. They follow the this structu
 **XML**:
 
 ```xml
-TODO
+<?xml version="1.0"?>
+<root>
+  <name>SchemeName</name>
+  <targetTypes>
+    <item>TargetType</item>
+    <item>...</item> <!--further TargetTypes if needed-->
+  </targetTypes>
+  <labelSets>
+    <item>
+      <name>LabelSetName</name>
+      <exclusive>false</exclusive> <!--or true-->
+      <appliesToTargetTypes>
+        <item>TargetType</item>
+      </appliesToTargetTypes>
+      <labels>
+        <item>Label</item>
+        <item>...</item> <!--further Labels if needed-->
+      </labels>
+    </item>
+  </labelSets>
+  <linkSets>
+    <item>
+      <name>LinkSetName</name>
+      <startType>TargetType</startType> <!--reference TargetType-->
+      <endType>TargetType</endType> <!--reference TargetType-->
+      <allowUnlabeledLinks></allowUnlabeledLinks>
+      <linkLabels>
+        <item>LinkLabel</item>
+        <item>...</item> <!--further LinkLabels if needed-->
+      </linkLabels>
+    </item>
+  </linkSets>
+</root>
 ```
 
-**JSON example**:
+**XML example**:
 ```xml
-TODO
+<?xml version="1.0"?>
+<root>
+  <name>ThreeLinkSetsComplex</name>
+  <targetTypes>
+    <item>verb</item>
+    <item>passage</item>
+  </targetTypes>
+  <labelSets>
+    <item>
+      <name>SituationEntityType1</name>
+      <exclusive>false</exclusive>
+      <appliesToTargetTypes>
+        <item>verb</item>
+      </appliesToTargetTypes>
+      <labels>
+        <item>STATE</item>
+        <item>EVENT</item>
+        <item>GENERIC</item>
+        <item>OTHER</item>
+      </labels>
+    </item>
+    <item>
+      <name>SituationEntityType2</name>
+      <exclusive>true</exclusive>
+      <appliesToTargetTypes>
+        <item>verb</item>
+      </appliesToTargetTypes>
+      <labels>
+        <item>STATE</item>
+        <item>CHOCO</item>
+        <item>NONE</item>
+        <item>OTHER</item>
+      </labels>
+    </item>
+    <item>
+      <name>SituationEntityType3</name>
+      <exclusive>false</exclusive>
+      <appliesToTargetTypes>
+        <item>passage</item>
+      </appliesToTargetTypes>
+      <labels>
+        <item>STATE</item>
+        <item>CHOCO</item>
+        <item>NONE</item>
+        <item>OTHER</item>
+      </labels>
+    </item>
+  </labelSets>
+  <linkSets>
+    <item>
+      <name>LinkSet1</name>
+      <startType>verb</startType>
+      <endType>verb</endType>
+      <allowUnlabeledLinks></allowUnlabeledLinks>
+      <linkLabels>
+        <item>before</item>
+        <item>after</item>
+        <item>overlap</item>
+      </linkLabels>
+    </item>
+    <item>
+      <name>LinkSet2</name>
+      <startType>verb</startType>
+      <endType>verb</endType>
+      <allowUnlabeledLinks></allowUnlabeledLinks>
+      <linkLabels>
+        <item>brown</item>
+        <item>yellow</item>
+        <item>red</item>
+      </linkLabels>
+    </item>
+    <item>
+      <name>LinkSet3</name>
+      <startType>verb</startType>
+      <endType>passage</endType>
+      <allowUnlabeledLinks></allowUnlabeledLinks>
+      <linkLabels>
+        <item>brown</item>
+        <item>blue</item>
+        <item>red</item>
+      </linkLabels>
+    </item>
+  </linkSets>
+</root>
 ```
