@@ -24,15 +24,16 @@ Please install [PostgreSQL 9.3](http://www.postgresql.org).
       grant all privileges on database discanno to post
       ALTER USER postgres WITH PASSWORD 'postgres';
       ````
-    * When you deploy the web application for the first time (see below), the database tables will be created automatically.
+ 
+* **IMPORTANT:** When you deploy the web application for the first time, the database tables will be created automatically. So now is the time to restart your server or to deploy your WAR file. Then come back to this page and follow the instructions below.
 
 
+   * To gain access create the first user (admin) by executing the following statement via psql shell or pgAdmin:
 
-
-* To gain access create the first user (admin) by executing the following statement via psql shell or pgAdmin:
-````
-\connect discanno;
-insert into users (id, createdate, email, lastname, prename, password, role) values (0, localtimestamp, 'admin@discanno.de',
-'DiscAnno', 'Admin', '-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
-````
-* Now you can login with the email "admin@discanno.de" and "secret" as the password. With the access you can create new users and change your password. The password is hashed, so just inserting the original password would have not worked.
+     ````
+     \connect discanno;
+     insert into users (id, createdate, email, lastname, prename, password, role)
+     values (0, localtimestamp, admin@discanno.de', 'DiscAnno', 'Admin',
+     '-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
+      ````
+   * Now you can login with the email "admin@discanno.de" and "secret" as the password. With the access you can create new users and change your password. The password is hashed, so just inserting the original password would have not worked.
