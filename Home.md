@@ -6,9 +6,6 @@
 * how to manage your [schemes](/annefried/discanno/wiki/Scheme)
 * how to manage your [users] (/annefried/discanno/wiki/Users)
 
-### Installation instructions
-* setup instructions 
-
-
-### Infos for developers
-* 
+### Setup
+* installation instructions for [admins](/annefried/discanno/wiki/Installation-instructions)
+* setup instructions for [developers](/annefried/discanno/wiki/Development-setup)
