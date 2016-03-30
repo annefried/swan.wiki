@@ -32,6 +32,8 @@ Click on the left "+" Button to toggle the project and get a complete overview o
 Add a document to the project by clicking "+ Document". Documents need to be simple .txt files. All annotations in DiscAnno are simply represented in a stand-off format corresponding to character offsets in the original file. If your file has weird whitespaces on lines, don't worry, DiscAnno's editor won't show them, but still export the correct offsets (for the original input document) for you.
 
 You can also upload spans as marked for annotation using the following JSON format, which also simply corresponds to character offsets in the input documents. Make sure that your .txt files and the .json files have the same prefixes, and that the annotation types that you assign in the JSON file match your annotation scheme.
+The current version does not yet support upload of links defined for annotation; this will follow in the next release.
+
 ```
 TODO: add example for JSON file / uploading targets
 ```
