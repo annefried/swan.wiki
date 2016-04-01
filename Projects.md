@@ -35,5 +35,23 @@ You can also upload spans as marked for annotation using the following JSON form
 The current version does not yet support upload of links defined for annotation; this will follow in the next release.
 
 ```
-TODO: add example for JSON file / uploading targets
+{
+   "targets":[
+      {
+         "type":"verb",
+         "begin":"5",
+         "end":"11"
+      },
+      {
+         "type":"verb",
+         "begin":"12",
+         "end":"17"
+      },
+      {
+         "type":"verb",
+         "begin":"26",
+         "end":"37"
+      }
+   ]
+}
 ```
