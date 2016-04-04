@@ -3,7 +3,7 @@
 ### Info for DiscAnno users (annotators & project managers)
 * how to use the [annotation editor](/annefried/discanno/wiki/Editor) (TODO)
 * how to manage your [projects](/annefried/discanno/wiki/Projects)
-* how to manage your [annotation schemes](/annefried/discanno/wiki/Annotation-schemes)
+* how to manage your [annotation schemes](/annefried/discanno/wiki/Annotation-schemes) (TODO)
 
 ### Setup
 * installation instructions for [admins](/annefried/discanno/wiki/Installation-instructions)
