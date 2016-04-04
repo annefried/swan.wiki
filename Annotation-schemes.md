@@ -1,6 +1,6 @@
-The scheme determines how a document is supposed to be annotated. ...
+The annotation scheme determines how a document is supposed to be annotated, i.e., which **annotation types** can be assigned to a span, and which labels can apply to a type. Labels are organized in **label sets**, i.e., a label set consists of a set of labels which apply to one or more annotation types. In addition, you can define **link types**, which start at an annotation of a particular annotation type, and end at an annotation of a particular annotation type. Links can also be labeled, and labels for links are also organized in sets of labels.
 
-# Manage Your Schemes
+# Overview of schemes
 [[images/DiscAnno_Schemes_Overview.png]]
 
 Simply manage your created schemes. You can add further schemes, view or delete them. If the scheme is still used by a project, the delete action is not possible and the symbol is greyed out.
