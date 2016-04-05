@@ -1,8 +1,14 @@
 ## Setup of postgres database
 
-Please install [PostgreSQL 9.3](http://www.postgresql.org).
+Please install [PostgreSQL 9.1](http://www.postgresql.org).
 
->**Important**: If you choose another version than 9.3, then put the corresponding JDBC driver in the glassfish4/glassfish/lib folder: https://jdbc.postgresql.org/download.html. Before you deploy the application. If GlassFish is not able to create a connection to the database before you deploy the WebApp you will probably cause a bug in GlassFish named "invalid resource: cannot find jdbc/DiscAnno__pm"!
+>**Important**: If you choose another version than 9.1, then put the corresponding JDBC driver in the glassfish4/glassfish/lib folder: https://jdbc.postgresql.org/download.html. Before you deploy the application. If GlassFish is not able to create a connection to the database before you deploy the WebApp you will probably cause a bug in GlassFish named "invalid resource: cannot find jdbc/DiscAnno__pm"!
+
+  *  For example, installation of PostgreSQL in ubuntu (also starts the service):
+    ```
+     sudo apt-get install postgresql-9.1
+    ```
+
 
   * Configuration:
     * User: postgres
