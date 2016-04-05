@@ -20,16 +20,16 @@ There are two supported file formats: JSON and XML. They follow the this structu
 ```json
 {  
    "name":"SchemeName", // General information
-   "targetTypes":[ // defining TargetTypes
-      "TargetType",
-      ... // further TargetTypes if needed
+   "spanTypes":[ // defining span types
+      "SomeType",
+      ... // further span types if needed
    ],
    "labelSets":[ // LabelSets
       {  
          "name":"LabelSetName",
          "exclusive":true, // or false
-         "appliesToTargetTypes":[  
-            "TargetType"
+         "appliesToSpanTypes":[  
+            "SomeType"
          ],
          "labels":[  
             "Label",
@@ -38,12 +38,11 @@ There are two supported file formats: JSON and XML. They follow the this structu
       },
       ... // further LabelSets if needed
    ],
-   "linkSets":[ // LinkSet
+   "linkTypes":[ // LinkSet
       {  
          "name": "LinkSetName",
-         "startType":"TargetType", // reference TargetType
-         "endType":"TargetType", // reference TargetType
-         "allowUnlabeledLinks":false, // or false
+         "startSpanType":"spanType", // reference span type
+         "endSpanType":"spanType", // reference span type
          "linkLabels":[  
             "LinkLabel",
             ... // further LinkLabels if needed
@@ -54,88 +53,6 @@ There are two supported file formats: JSON and XML. They follow the this structu
 }
 ```
 
-**JSON example**:
-```json
-{  
-   "name":"ThreeLinkSetsComplex",
-   "targetTypes":[  
-      "verb",
-      "passage"
-   ],
-   "labelSets":[
-      {  
-         "name":"SituationEntityType1",
-         "exclusive":false,
-         "appliesToTargetTypes":[  
-            "verb"
-         ],
-         "labels":[  
-            "STATE",
-            "EVENT",
-            "GENERIC",
-            "OTHER"
-         ]
-      },
-      {  
-         "name":"SituationEntityType2",
-         "exclusive":true,
-         "appliesToTargetTypes":[  
-            "verb"
-         ],
-         "labels":[  
-            "STATE",
-            "CHOCO",
-            "NONE",
-            "OTHER"
-         ]
-      },
-      {  
-         "name":"SituationEntityType3",
-         "exclusive":false,
-         "appliesToTargetTypes":[  
-            "passage"
-         ],
-         "labels":[  
-            "STATE",
-            "CHOCO",
-            "NONE",
-            "OTHER"
-         ]
-      }
-   ],
-   "linkSets":[  
-      {  
-         "startType":"verb",
-         "endType":"verb",
-         "allowUnlabeledLinks":false,
-         "linkLabels":[  
-            "before",
-            "after",
-            "overlap"
-         ]
-      },
-      {  
-         "startType":"verb",
-         "endType":"verb",
-         "allowUnlabeledLinks":false,
-         "linkLabels":[  
-            "brown",
-            "yellow",
-            "red"
-         ]
-      },
-      {  
-         "startType":"verb",
-         "endType":"passage",
-         "allowUnlabeledLinks":true,
-         "linkLabels":[  
-            "brown",
-            "blue",
-            "red"
-         ]
-      }
-   ]
-}
 ```
 **XML**:
 
@@ -143,122 +60,34 @@ There are two supported file formats: JSON and XML. They follow the this structu
 <?xml version="1.0"?>
 <root>
   <name>SchemeName</name>
-  <targetTypes>
-    <item>TargetType</item>
-    <item>...</item> <!--further TargetTypes if needed-->
-  </targetTypes>
+  <spanTypes>
+    <spanType>SomeSpanType</spanType>
+    <spanType>...</spanType> <!--further span types if needed-->
+  </spanTypes>
   <labelSets>
-    <item>
+    <labelSet>
       <name>LabelSetName</name>
       <exclusive>false</exclusive> <!--or true-->
-      <appliesToTargetTypes>
-        <item>TargetType</item>
-      </appliesToTargetTypes>
+      <appliesToSpanTypes>
+        <spanType>TargetType</spanType>
+      </appliesToSpanTypes>
       <labels>
-        <item>Label</item>
-        <item>...</item> <!--further Labels if needed-->
+        <label>Label</label>
+        <label>...</label> <!--further Labels if needed-->
       </labels>
     </item>
   </labelSets>
-  <linkSets>
-    <item>
+  <linkTypes>
+    <linkType>
       <name>LinkSetName</name>
-      <startType>TargetType</startType> <!--reference TargetType-->
-      <endType>TargetType</endType> <!--reference TargetType-->
-      <allowUnlabeledLinks></allowUnlabeledLinks>
+      <startSpanType>SomeSpanType</startSpanType> <!--reference spanType-->
+      <endSpanType>SomeSpanType</endSpanType> <!--reference spanType-->
       <linkLabels>
-        <item>LinkLabel</item>
-        <item>...</item> <!--further LinkLabels if needed-->
+        <label>LinkLabel</label>
+        <label>...</label> <!--further LinkLabels if needed-->
       </linkLabels>
-    </item>
-  </linkSets>
-</root>
-```
-
-**XML example**:
-```xml
-<?xml version="1.0"?>
-<root>
-  <name>ThreeLinkSetsComplex</name>
-  <targetTypes>
-    <item>verb</item>
-    <item>passage</item>
-  </targetTypes>
-  <labelSets>
-    <item>
-      <name>SituationEntityType1</name>
-      <exclusive>false</exclusive>
-      <appliesToTargetTypes>
-        <item>verb</item>
-      </appliesToTargetTypes>
-      <labels>
-        <item>STATE</item>
-        <item>EVENT</item>
-        <item>GENERIC</item>
-        <item>OTHER</item>
-      </labels>
-    </item>
-    <item>
-      <name>SituationEntityType2</name>
-      <exclusive>true</exclusive>
-      <appliesToTargetTypes>
-        <item>verb</item>
-      </appliesToTargetTypes>
-      <labels>
-        <item>STATE</item>
-        <item>CHOCO</item>
-        <item>NONE</item>
-        <item>OTHER</item>
-      </labels>
-    </item>
-    <item>
-      <name>SituationEntityType3</name>
-      <exclusive>false</exclusive>
-      <appliesToTargetTypes>
-        <item>passage</item>
-      </appliesToTargetTypes>
-      <labels>
-        <item>STATE</item>
-        <item>CHOCO</item>
-        <item>NONE</item>
-        <item>OTHER</item>
-      </labels>
-    </item>
-  </labelSets>
-  <linkSets>
-    <item>
-      <name>LinkSet1</name>
-      <startType>verb</startType>
-      <endType>verb</endType>
-      <allowUnlabeledLinks></allowUnlabeledLinks>
-      <linkLabels>
-        <item>before</item>
-        <item>after</item>
-        <item>overlap</item>
-      </linkLabels>
-    </item>
-    <item>
-      <name>LinkSet2</name>
-      <startType>verb</startType>
-      <endType>verb</endType>
-      <allowUnlabeledLinks></allowUnlabeledLinks>
-      <linkLabels>
-        <item>brown</item>
-        <item>yellow</item>
-        <item>red</item>
-      </linkLabels>
-    </item>
-    <item>
-      <name>LinkSet3</name>
-      <startType>verb</startType>
-      <endType>passage</endType>
-      <allowUnlabeledLinks></allowUnlabeledLinks>
-      <linkLabels>
-        <item>brown</item>
-        <item>blue</item>
-        <item>red</item>
-      </linkLabels>
-    </item>
-  </linkSets>
+    </linkType>
+    <!-- further link types if needed -->
+  </linkTypes>
 </root>
 ```
