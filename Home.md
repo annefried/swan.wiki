@@ -1,7 +1,7 @@
 ## Welcome to the DiscAnno wiki!
 
 ### Info for DiscAnno users (annotators & project managers)
-* how to use the [annotation editor](/annefried/discanno/wiki/Editor) (TODO)
+* how to use the [annotation editor](/annefried/discanno/wiki/Editor)
 * how to manage your [projects](/annefried/discanno/wiki/Projects)
 * how to manage your [annotation schemes](/annefried/discanno/wiki/Annotation-schemes)
 
