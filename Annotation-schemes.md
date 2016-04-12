@@ -52,7 +52,6 @@ There are two supported file formats: JSON and XML. They follow the this structu
 }
 ```
 
-```
 **XML**:
 
 ```xml
