@@ -3,6 +3,7 @@
 Set-up instructions on Linux.
 
 * **STEP 1**: Install the [Glassfish server] (https://glassfish.java.net).
+  * Make sure that Glassfish is using Java 8 by setting JAVA_HOME appropriately.
 * **STEP 2**: Install postgres and create the discanno database following [these instructions](/annefried/discanno/wiki/Database-setup).
 * **STEP 3**: Deploy the DiscAnno web application on your Glassfish server.
   * Go to the installation directory of your Glassfish server and type the following.
