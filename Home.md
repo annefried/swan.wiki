@@ -8,3 +8,6 @@
 ### Setup
 * installation instructions for [admins](/annefried/discanno/wiki/Installation-instructions)
 * setup instructions for [developers](/annefried/discanno/wiki/Development-setup)
+
+### Developer wiki
+* [plans](/annefried/discanno/wiki/plans) for next release
