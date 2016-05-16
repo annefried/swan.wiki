@@ -14,7 +14,7 @@
 * D3:
   * https://en.wikipedia.org/wiki/D3.js
   * https://stackoverflow.com/questions/13187112/what-is-the-difference-between-d3-and-jquery
-* maven, jQuery, npm, bower, ...
+* PostgreSQL, maven, jQuery, npm, bower, ...
 * If you are interested in testing:
   * Backend: JUnit, Mockito, JaCoCo, h2
   * Frontend: Karma, Jasmine, Selenium
