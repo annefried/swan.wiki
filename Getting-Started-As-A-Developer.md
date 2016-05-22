@@ -17,7 +17,13 @@
 * PostgreSQL, maven, jQuery, npm, bower, ...
 * If you are interested in testing:
   * Backend: JUnit, Mockito, JaCoCo, h2
-  * Frontend: Karma, Jasmine, Selenium
+  * Frontend:
+    * Karma
+    * Jasmine
+    * Selenium (e2e tests)
+    * Protractor (e2e tests):
+      * https://github.com/CarmenPopoviciu/protractor-styleguide
+      * http://thejackalofjavascript.com/end-to-end-testing-with-protractor/
 
 ### Useful tutorials
 * will follow...
