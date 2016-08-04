@@ -18,7 +18,7 @@
 
 
 ## First steps
-* Open the DiscAnno project with NetBeans. Right-click the project and say "Clean and Build''.
+* Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
 * Restart the server (Window → Services → Servers → right click on GlassFish 4.1 → restart)
 * Deploy the application: right-click on the project and press "Run". Now, the database tables will be created. Go back to the [database setup instructions](/annefried/discanno/wiki/Database-setup) in order to create your admin user.
 
