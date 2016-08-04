@@ -2,7 +2,7 @@
 
 Please install [PostgreSQL 9.1](http://www.postgresql.org).
 
->**Important**: If you choose another version than 9.1, then put the corresponding JDBC driver in the glassfish4/glassfish/lib folder: https://jdbc.postgresql.org/download.html. Before you deploy the application. If GlassFish is not able to create a connection to the database before you deploy the WebApp you will probably cause a bug in GlassFish named "invalid resource: cannot find jdbc/DiscAnno__pm"!
+>**Important**: If you choose another version than 9.1, then put the corresponding JDBC driver in the glassfish4/glassfish/lib folder: https://jdbc.postgresql.org/download.html. Before you deploy the application. If GlassFish is not able to create a connection to the database before you deploy the WebApp you will probably cause a bug in GlassFish named "invalid resource: cannot find jdbc/SWAN__pm"!
 
   *  For example, installation of PostgreSQL in ubuntu (also starts the service and creates the postgres user):
     ```
@@ -14,20 +14,20 @@ Please install [PostgreSQL 9.1](http://www.postgresql.org).
     * User: postgres
     * Password: postgres (**recommendation**: use something more clever, and adjust in WEB-INF/glassfish-resources.xml)
     * Port: 5432
-    * Create a database named "discanno" (e.g., start psql and type):
+    * Create a database named "swan" (e.g., start psql and type):
 
       ````
-      create database discanno;
+      create database swan;
       ````
     * Optional: if your postgres admin user is different from postgres, create a user named "postgres"
 
       ````
       create user postgres with password 'postgres';
       ````
-    * and grant permission to postgres user on discanno database:
+    * and grant permission to postgres user on swan database:
 
       ````
-      grant all privileges on database discanno to post
+      grant all privileges on database swan to post
       ALTER USER postgres WITH PASSWORD 'postgres';
       ````
  
@@ -37,7 +37,7 @@ Please install [PostgreSQL 9.1](http://www.postgresql.org).
    * To gain access create the first user (admin) by executing the following statement via psql shell or pgAdmin:
 
      ````
-     \connect discanno;
-     insert into users (createdate, email, lastname, prename, password, role) values (localtimestamp, 'admin@discanno.de', 'DiscAnno', 'Admin','-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
+     \connect swan;
+     insert into users (createdate, email, lastname, prename, password, role) values (localtimestamp, 'admin@swan.de', 'DiscAnno', 'Admin','-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
       ````
-   * Now you can login with the email "admin@discanno.de" and "secret" as the password. With the access you can create new users and change your password. The password is hashed, so just inserting the original password would have not worked.
+   * Now you can login with the email "admin@swan.de" and "secret" as the password. With the access you can create new users and change your password. The password is hashed, so just inserting the original password would have not worked.
