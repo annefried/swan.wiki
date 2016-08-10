@@ -17,38 +17,61 @@ There are two supported file formats: JSON and XML. They follow the this structu
 
 **JSON**:
 ```json
-{  
-   "name":"SchemeName", // General information
-   "spanTypes":[ // defining span types
-      "SomeType",
-      ... // further span types if needed
-   ],
-   "labelSets":[ // LabelSets
-      {  
-         "name":"LabelSetName",
-         "exclusive":true, // or false
-         "appliesToSpanTypes":[  
-            "SomeType"
-         ],
-         "labels":[  
-            "Label",
-            ... // further Labels if needed
-         ]
-      },
-      ... // further LabelSets if needed
-   ],
-   "linkTypes":[ // LinkSet
-      {  
-         "name": "LinkSetName",
-         "startSpanType":"spanType", // reference span type
-         "endSpanType":"spanType", // reference span type
-         "linkLabels":[  
-            "LinkLabel",
-            ... // further LinkLabels if needed
-         ]
-      },
-      ... // further LinkSets if needed
-   ]
+{
+	"name": "SchemeName", // General information
+	"visElements": [ // defining the visualization
+		{
+			"visState": "hidden",
+			"visKind": "graph"
+		},
+		{
+			"visState": "hidden",
+			"visKind": "timeline"
+		}
+	],
+	"spanTypes": [
+		{
+			"name": "SomeType"
+		}
+        // further span types if needed
+	],
+	"labelSets": [
+		{
+			"name": "LabelSetName",
+			"exclusive": true, // or false
+			"labels": [
+				{
+					"name": "Label"
+				}
+                // further Labels if needed
+			],
+			"appliesToSpanTypes": [
+				{
+					"name": "SomeType"
+				}
+			]
+		}
+        // further LabelSets if needed
+	],
+	"linkTypes": [
+		{
+			"name": "LinkSetName",
+			"startSpanType": { // reference span type
+				"name": "SomeType"
+			},
+			"endSpanType": { // reference span type
+				"name": "SomeType"
+			},
+			"linkLabels": [
+				{
+					"name": "LinkLabel",
+					"options": []
+				}
+                // further LinkLabels if needed
+			]
+		}
+        // further LinkSets if needed
+	]
 }
 ```
 
