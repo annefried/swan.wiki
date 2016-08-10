@@ -57,35 +57,49 @@ There are two supported file formats: JSON and XML. They follow the this structu
 ```xml
 <?xml version="1.0"?>
 <root>
-  <name>SchemeName</name>
-  <spanTypes>
-    <spanType>SomeSpanType</spanType>
-    <spanType>...</spanType> <!--further span types if needed-->
-  </spanTypes>
-  <labelSets>
-    <labelSet>
-      <name>LabelSetName</name>
-      <exclusive>false</exclusive> <!--or true-->
-      <appliesToSpanTypes>
-        <spanType>TargetType</spanType>
-      </appliesToSpanTypes>
-      <labels>
-        <label>Label</label>
-        <label>...</label> <!--further Labels if needed-->
-      </labels>
-    </item>
-  </labelSets>
-  <linkTypes>
-    <linkType>
-      <name>LinkSetName</name>
-      <startSpanType>SomeSpanType</startSpanType> <!--reference spanType-->
-      <endSpanType>SomeSpanType</endSpanType> <!--reference spanType-->
-      <linkLabels>
-        <label>LinkLabel</label>
-        <label>...</label> <!--further LinkLabels if needed-->
-      </linkLabels>
-    </linkType>
-    <!-- further link types if needed -->
-  </linkTypes>
+	<name>Scheme Name</name>
+	<visElements>
+        <visElement>
+		    <visState>hidden</visState> <!-- or closed -->
+		    <visKind>graph</visKind>
+        </visElement>
+        <visElement>
+		    <visState>hidden</visState>
+		    <visKind>timeline</visKind>
+        </visElement>
+	</visElements>
+	<spanTypes>
+		<spanType name="SomeSpanType"/>
+        <spanType name="..."/> <!-- further span types if needed -->
+	</spanTypes>
+    <labelSets>
+        <labelSet>
+		    <name>LabelSetName</name>
+		    <exclusive>false</exclusive> <!-- or true -->
+            <appliesToSpanTypes>
+			    <spanType name="SomeSpanType"/>
+		    </appliesToSpanTypes>
+		    <labels>
+			    <label name="Label"/>
+                <label name="..."/> <!-- further Labels if needed -->
+		    </labels>
+        </labelSet>
+	</labelSets>
+	<linkTypes>
+        <linkType>
+		    <name>LinkSetName</name>
+		    <startSpanType name="SomeSpanType"/> <!-- reference spanType -->
+		    <endSpanType name="SomeSpanType"/> <!-- reference spanType -->
+		    <linkLabels>
+		    	<label>
+			    	<name>LinkLabel</name>
+			    	<options>
+			    	</options>
+			    </label>
+                <label>...</label> <!-- further LinkLabels if needed -->
+		    </linkLabels>
+        </linkType>
+        <!-- further link types if needed -->
+	</linkTypes>
 </root>
 ```
