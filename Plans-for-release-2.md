@@ -10,6 +10,8 @@
   * possibility to upload the tokenization
 * Rework scheme editor as a wizard (Julia) (Prio)
   * dropdown list in editor available
+* image analysis (No prio)
+  * Max Planck Institut?
 
 * Amazon Turk Crowdsourcing (Later prio)
   * FP
