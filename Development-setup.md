@@ -1,5 +1,5 @@
 ## Development environment
-# Required
+### Required
 * Git
   * Windows: https://desktop.github.com/
   * Mac: https://mac.github.com/
@@ -10,7 +10,7 @@
   * Note: NetBeans 8.1 comes with GlassFish 4.1
 * Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
 
-# Supplementary tools
+### Supplementary tools
 * pgAdmin3 for viewing and manipulating the database: http://www.pgadmin.org/download/
 * JSONView Add-Ons for your browser:
   * Can be very handy to have well formatted JSON
