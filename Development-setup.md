@@ -7,7 +7,7 @@
 * JDK8:
   * Make sure you have installed the Java Development Kit 8 and not an older version or OpenJDK.
 * A Java IDE such as NetBeans 8.1 (JavaEE version) (https://netbeans.org/downloads/):
-  * Note: NetBeans 8.1 comes with GlassFish 4.1
+* GlassFish 4.1: https://glassfish.java.net/download.html
 * Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
 
 ### Supplementary tools
