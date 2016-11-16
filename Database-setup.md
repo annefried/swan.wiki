@@ -22,7 +22,7 @@ Please install [PostgreSQL 9.3](http://www.postgresql.org).
       ````
       create user postgres with password 'postgres';
       ````
-    * and grant permission to postgres user on swan database:
+      and grant permission to postgres user on swan database:
 
       ````
       grant all privileges on database swan to post
