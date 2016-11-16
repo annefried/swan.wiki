@@ -15,11 +15,8 @@ Please install [PostgreSQL 9.3](http://www.postgresql.org).
     * Password: postgres (**recommendation**: use something more clever, and adjust in WEB-INF/glassfish-resources.xml)
     * Port: 5432
     * Create a database named "swan":
-      Start psql as postgres: `sudo -u postgres psql`
-      Within psql, type:
-      ````
-      create database swan;
-      ````
+      * Start psql as postgres: `sudo -u postgres psql`
+      * Within psql, type: `create database swan;`
     * Optional: if your postgres admin user is different from postgres, create a user named "postgres"
 
       ````
