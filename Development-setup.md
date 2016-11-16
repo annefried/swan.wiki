@@ -1,16 +1,17 @@
-## Git
-* Windows: https://desktop.github.com/
-* Mac: https://mac.github.com/
-* Windows/ Mac/ Linux: https://help.github.com/articles/set-up-git/
-
 ## Development environment
+# Required
+* Git
+  * Windows: https://desktop.github.com/
+  * Mac: https://mac.github.com/
+  * Windows/ Mac/ Linux: https://help.github.com/articles/set-up-git/ 
 * JDK8:
   * Make sure you have installed the Java Development Kit 8 and not an older version or OpenJDK.
-* NetBeans 8.1 (JavaEE version) (https://netbeans.org/downloads/):
-  * It is recommended to use NetBeans.
+* A Java IDE such as NetBeans 8.1 (JavaEE version) (https://netbeans.org/downloads/):
   * Note: NetBeans 8.1 comes with GlassFish 4.1
 * Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
-* pgAdmin 3 can be useful: http://www.pgadmin.org/download/
+
+# Supplementary tools
+* pgAdmin3 for viewing and manipulating the database: http://www.pgadmin.org/download/
 * JSONView Add-Ons for your browser:
   * Can be very handy to have well formatted JSON
   * Firefox: https://addons.mozilla.org/de/firefox/addon/jsonview/
