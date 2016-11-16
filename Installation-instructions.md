@@ -15,4 +15,4 @@ Set-up instructions on Linux.
 
     `<glassfish-install-dir>/bin/asadmin undeploy discanno`
 
-* **STEP 4**: Go back to the [database setup instructions](/annefried/swan/wiki/Database-setup) and create your first admin user. Now you can go to <your-domain>:8080/swan and log in as Now you can login using the email "admin@swan.de" and "secret" as the password.
+* **STEP 4**: Go back to the [database setup instructions](/annefried/swan/wiki/Database-setup) and create your first admin user. Now you can go to <your-domain>:8080/swan and log in using the email "admin@swan.de" and "secret" as the password.
