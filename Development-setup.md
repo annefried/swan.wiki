@@ -6,7 +6,7 @@
   * Windows/ Mac/ Linux: https://help.github.com/articles/set-up-git/ 
 * JDK8:
   * Make sure you have installed the Java Development Kit 8 and not an older version or OpenJDK.
-* A Java IDE such as NetBeans 8.1 (JavaEE version) (https://netbeans.org/downloads/):
+* A Java IDE such as NetBeans 8.1 (JavaEE version): https://netbeans.org/downloads/
 * GlassFish 4.1: https://glassfish.java.net/download.html
 * Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
 
