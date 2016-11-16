@@ -1,13 +1,14 @@
-## Welcome to the SWAN wiki!
+# Welcome to the SWAN wiki!
 
-### Info for SWAN users (annotators & project managers)
-* how to use the [annotation editor](/annefried/swan/wiki/Editor)
-* how to manage your [projects](/annefried/swan/wiki/Projects)
-* how to manage your [annotation schemes](/annefried/swan/wiki/Annotation-schemes)
+## Getting started with SWAN
 
-### Setup
-* installation instructions for [admins](/annefried/swan/wiki/Installation-instructions)
-* setup instructions for [developers](/annefried/swan/wiki/Development-setup)
+### Information for users (annotators & project managers)
+* How to use the [annotation editor](/annefried/swan/wiki/Editor)
+* How to manage your [projects](/annefried/swan/wiki/Projects)
+* How to manage your [annotation schemes](/annefried/swan/wiki/Annotation-schemes)
 
-### Developer wiki
-* [plans](/annefried/swan/wiki/plans) for next release
+### Information for admins
+* [Installation instructions](/annefried/swan/wiki/Installation-instructions)
+
+### Information for developers
+* Setup instructions for [developers](/annefried/swan/wiki/Development-setup)
