@@ -32,6 +32,16 @@ After [generating an SSH key](https://help.github.com/articles/generating-a-new-
 git clone git@github.com:annefried/swan.git
 ```
 
+
+### Installing Java JDK 8
+Execute the following commands:
+```
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt update
+sudo apt install oracle-java8-installer 
+```
+Then follow the instructions in the installer.
+
 ## IDEs
 ### NetBeans
 * Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
