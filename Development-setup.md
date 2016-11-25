@@ -1,4 +1,4 @@
-## Development environment
+# Development environment
 ### Required
 * Git
   * Windows: https://desktop.github.com/
