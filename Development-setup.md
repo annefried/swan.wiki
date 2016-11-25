@@ -6,7 +6,7 @@
   * Windows/ Mac/ Linux: https://help.github.com/articles/set-up-git/ 
 * JDK8:
   * Make sure you have installed the Java Development Kit 8 and not an older version or OpenJDK.
-* A Java IDE such as IntelliJ IDEA: https://www.jetbrains.com/idea/
+* A Java IDE such as IntelliJ IDEA: https://www.jetbrains.com/idea/ (the Ultimate version is [free for students](https://www.jetbrains.com/student/))
 * GlassFish 4.1: https://glassfish.java.net/download.html
 * Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
 
