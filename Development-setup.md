@@ -25,6 +25,8 @@ If you have not installed git already, you can do so by opening a terminal and e
 ```
 sudo apt install git
 ```
+
+### Installing git
 After [generating an SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/), you can clone the repository by typing:
 ```
 git clone git@github.com:annefried/swan.git
