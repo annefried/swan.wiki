@@ -45,6 +45,10 @@ Then follow the instructions in the installer.
 ### Installing a Java IDE
 Download and install a Java IDE of your choice. We suggest [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) (it's [free for students](https://www.jetbrains.com/student/)); the following instructions assume that you are using IDEA and may differ for other IDEs.
 
+
+### Installing GlassFish
+Download GlassFish 4 (**Java EE 7 Full Platform**) from the [GlassFish website](https://glassfish.java.net/download.html) and install it.
+
 ## IDEs
 ### NetBeans
 * Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
