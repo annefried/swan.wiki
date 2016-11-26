@@ -43,7 +43,7 @@ sudo apt install oracle-java8-installer
 Then follow the instructions in the installer.
 
 ### Installing a Java IDE
-Download and install a Java IDE. We suggest [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) (it's [free for students](https://www.jetbrains.com/student/))
+Download and install a Java IDE of your choice. We suggest [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) (it's [free for students](https://www.jetbrains.com/student/)); the following instructions assume that you are using IDEA and may differ for other IDEs.
 
 ## IDEs
 ### NetBeans
