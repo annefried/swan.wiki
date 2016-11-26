@@ -49,6 +49,13 @@ Download and install a Java IDE of your choice. We suggest [IntelliJ IDEA Ultima
 ### Installing GlassFish
 Download GlassFish 4 (**Java EE 7 Full Platform**) from the [GlassFish website](https://glassfish.java.net/download.html) and unzip the files in a location of your choice (e.g. `/opt/`).
 
+
+### Installing PostgreSQL
+Install PostgreSQL 9.5:
+```
+sudo apt install postgresql-9.5
+```
+
 ## IDEs
 ### NetBeans
 * Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
