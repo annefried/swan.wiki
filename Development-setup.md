@@ -42,6 +42,9 @@ sudo apt install oracle-java8-installer
 ```
 Then follow the instructions in the installer.
 
+### Installing a Java IDE
+Download and install a Java IDE. We suggest [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) (it's [free for students](https://www.jetbrains.com/student/))
+
 ## IDEs
 ### NetBeans
 * Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
