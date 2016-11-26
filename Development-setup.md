@@ -47,7 +47,7 @@ Download and install a Java IDE of your choice. We suggest [IntelliJ IDEA Ultima
 
 
 ### Installing GlassFish
-Download GlassFish 4 (**Java EE 7 Full Platform**) from the [GlassFish website](https://glassfish.java.net/download.html) and unzip the files in a location of your choice (e.g. /opt/).
+Download GlassFish 4 (**Java EE 7 Full Platform**) from the [GlassFish website](https://glassfish.java.net/download.html) and unzip the files in a location of your choice (e.g. `/opt/`).
 
 ## IDEs
 ### NetBeans
