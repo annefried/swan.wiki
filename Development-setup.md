@@ -66,7 +66,11 @@ create database swan;
 
 
 ### Setting up SWAN in IDEA
-When booting up IDEA, select "Import Project" and choose the SWAN directory. When ask whether to import the project from an external model, choose "Maven". When asked to choose an SDK, choose "JDK" and select the Java JDK installation path (usually `/usr/lib/jvm/java-8-oracle/`). Otherwise, leave all defaults.
+When booting up IDEA, select "Import Project" and choose the SWAN directory.
+
+When asked whether to import the project from an external model, choose "Maven".
+
+When asked to choose an SDK, choose "JDK" and select the Java JDK installation path (usually `/usr/lib/jvm/java-8-oracle/`). Otherwise, leave all defaults.
 
 ## IDEs
 ### NetBeans
