@@ -59,9 +59,11 @@ Start PostgreSQL as user "postgres" by typing:
 ```
 sudo -u postgres psql
 ```
-Within psql, create the swan database:
+Within psql, create the swan database and grant the necessary privileges to postgres:
 ```
 create database swan;
+grant all privileges on database swan to postgres;
+ALTER USER postgres WITH PASSWORD 'postgres';
 ```
 
 
@@ -71,6 +73,18 @@ When booting up IDEA, select "Import Project" and choose the SWAN directory.
 When asked whether to import the project from an external model, choose "Maven".
 
 When asked to choose an SDK, choose "JDK" and select the Java JDK installation path (usually `/usr/lib/jvm/java-8-oracle/`). Otherwise, leave all defaults.
+
+After having imported the project, go to "Run" → "Edit configurations" and add a new configuration (GlassFish Server).
+
+In the "Server" tab, insert the following values:
+* **Application Server:** Navigate to GlassFish installation directory (/opt/glassfish4)
+* **Open Browser (URL):** `http://localhost:8080/swan/`
+* **Server Domain:** `domain1`
+* **Before launch:** Add entry "Build 'swan.war' artifact"
+
+In the "Deployment" tab, add → "Artifact..." → swan:war
+
+Apart from these, leave all default values. (If the dialog says "Not suited for debugging", you can press the button that says "fix".) Press OK and run this configuration. Your browser should start, displaying the SWAN signin page (`http://localhost:8080/swan/signin.html`)
 
 ## IDEs
 ### NetBeans
