@@ -84,6 +84,14 @@ In the "Deployment" tab, add → "Artifact..." → swan:war
 
 Apart from these, leave all default values. (If the dialog says "Not suited for debugging", you can press the button that says "fix".) Press OK and run this configuration. Your browser should start, displaying the SWAN signin page (`http://localhost:8080/swan/signin.html`)
 
+### Creating the SWAN admin user
+In order to be able to log in to SWAN, you must create an admin user. In order to do this, start up `psql` after deploying SWAN for the first time, and execute the following statements:
+```
+\connect swan;
+insert into users (createdate, email, lastname, prename, password, role) values (localtimestamp, 'admin@swan.de', 'SWAN', 'Admin','-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
+```
+Now you can login with the email "admin@swan.de" and "secret" as the password. With the access you can create new users and change your password. (The password is hashed, so just inserting the original password would have not worked.)
+
 ## IDEs
 ### NetBeans
 * Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
