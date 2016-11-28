@@ -93,16 +93,3 @@ In order to be able to log in to SWAN, you must create an admin user. In order t
 insert into users (createdate, email, lastname, prename, password, role) values (localtimestamp, 'admin@swan.de', 'SWAN', 'Admin','-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
 ```
 After redeploying, you will be able to login with the email "admin@swan.de" and "secret" as the password. With the access you can create new users and change your password. (The password is hashed, so just inserting the original password would have not worked.)
-
-## IDEs
-### NetBeans
-* Open the SWAN project with NetBeans. Right-click the project and say "Clean and Build''.
-* Restart the server (Window → Services → Servers → right click on GlassFish 4.1 → restart)
-* Deploy the application: right-click on the project and press "Run". Now, the database tables will be created. Go back to the [database setup instructions](/annefried/discanno/wiki/Database-setup) in order to create your admin user.
-
-### IntelliJ
-ToDo Complete
-https://stackoverflow.com/questions/29865172/how-to-make-idea-recognise-keywords-from-jasmine-node-js-package
-
-### Eclipse
-ToDo
