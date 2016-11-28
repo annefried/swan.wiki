@@ -19,7 +19,7 @@
 
 
 ## Setup instructions
-The following instructions are for Ubuntu 16.04. If you are using a different version of Ubuntu, some steps might be different. If you are using a different operating system, most steps are likely going to be radically different.
+The following instructions are for Ubuntu 16.04. If you are using a different version of Ubuntu, some steps might be different. If you are using a different operating system, many steps are likely going to be radically different.
 ### Installing git
 If you have not installed git already, you can do so by opening a terminal and entering the following command:
 ```
