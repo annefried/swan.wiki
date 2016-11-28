@@ -74,9 +74,7 @@ When asked whether to import the project from an external model, choose "Maven".
 
 When asked to choose an SDK, choose "JDK" and select the Java JDK installation path (usually `/usr/lib/jvm/java-8-oracle/`). Otherwise, leave all defaults.
 
-After having imported the project, go to "Run" → "Edit configurations" and add a new configuration (GlassFish Server).
-
-In the "Server" tab, insert the following values:
+After having imported the project, go to "Run" → "Edit configurations" and add a new configuration (GlassFish Server). In the "Server" tab, insert the following values:
 * **Application Server:** Navigate to GlassFish installation directory (/opt/glassfish4)
 * **Open Browser (URL):** `http://localhost:8080/swan/`
 * **Server Domain:** `domain1`
