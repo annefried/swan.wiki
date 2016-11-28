@@ -82,7 +82,9 @@ After having imported the project, go to "Run" → "Edit configurations" and add
 
 In the "Deployment" tab, add → "Artifact..." → swan:war
 
-Apart from these, leave all default values. (If the dialog says "Not suited for debugging", you can press the button that says "fix".) Press OK and run this configuration. Your browser should start, displaying the SWAN signin page (`http://localhost:8080/swan/signin.html`)
+Apart from these, leave all default values. (If the dialog says "Not suited for debugging", you can press the button that says "fix".)
+
+Press OK and run this configuration. Your browser should start, displaying the SWAN signin page (`http://localhost:8080/swan/signin.html`)
 
 ### Creating the SWAN admin user
 In order to be able to log in to SWAN, you must create an admin user. In order to do this, start up `psql` after deploying SWAN for the first time, and execute the following statements:
