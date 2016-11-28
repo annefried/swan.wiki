@@ -90,7 +90,7 @@ In order to be able to log in to SWAN, you must create an admin user. In order t
 \connect swan;
 insert into users (createdate, email, lastname, prename, password, role) values (localtimestamp, 'admin@swan.de', 'SWAN', 'Admin','-2d8bd2605ef266f054a2b774af60ffdd9534c9edec5cba71', 'admin');
 ```
-Now you can login with the email "admin@swan.de" and "secret" as the password. With the access you can create new users and change your password. (The password is hashed, so just inserting the original password would have not worked.)
+After redeploying, you will be able to login with the email "admin@swan.de" and "secret" as the password. With the access you can create new users and change your password. (The password is hashed, so just inserting the original password would have not worked.)
 
 ## IDEs
 ### NetBeans
