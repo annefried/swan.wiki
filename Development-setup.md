@@ -8,7 +8,7 @@
   * Make sure you have installed the Java Development Kit 8 and not an older version or OpenJDK.
 * A Java IDE such as IntelliJ IDEA: https://www.jetbrains.com/idea/ (the Ultimate version is [free for students](https://www.jetbrains.com/student/))
 * GlassFish 4.1: https://glassfish.java.net/download.html
-* Postgres 9.3: follow [these instructions](/annefried/discanno/wiki/Database-setup).
+* Postgres 9.{1,3,5}
 
 ### Supplementary tools
 * pgAdmin3 for viewing and manipulating the database: http://www.pgadmin.org/download/
