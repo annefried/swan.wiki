@@ -6,4 +6,4 @@ SWAN uses [Karma](https://karma-runner.github.io/1.0/index.html) and [Jasmine](h
 `npm install karma --save-dev`  
 `npm install karma-jasmine karma-chrome-launcher jasmine-core --save-dev`
 
-3. You should then be able to run the unit tests by simply typing `karma start`. Note that you have to be in the aforementioned folder for this.
+3. You should then be able to run the unit tests by simply typing `karma start`. Note that you have to be in the aforementioned folder to do this.
