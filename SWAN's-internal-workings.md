@@ -30,7 +30,7 @@ The frontend code is located at /src/main/webapp/ in the SWAN directory structur
 The information requested by the frontend is provided via
 [RESTful services](https://en.wikipedia.org/wiki/Representational_state_transfer):
 
-'''java
+'''
 @GET
 @Path("/byId/{projId}")
 @Produces({MediaType.APPLICATION_JSON})
