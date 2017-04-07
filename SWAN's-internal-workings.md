@@ -30,7 +30,7 @@ The frontend code is located at /src/main/webapp/ in the SWAN directory structur
 The information requested by the frontend is provided via
 [RESTful services](https://en.wikipedia.org/wiki/Representational_state_transfer):
 
-'''
+```java
 @GET
 @Path("/byId/{projId}")
 @Produces({MediaType.APPLICATION_JSON})
@@ -45,11 +45,11 @@ public Response getProjectById(@PathParam("projId") Long projId) {
             .build();
     } ...
 }
-'''
+```
 (/src/main/java/de/unisaarland/swan/rest/services/v1/ProjectFacadeREST.java)
 
 The next step in the chain is the [data access layer](https://en.wikipedia.org/wiki/Data_access_layer), which uses [data access objects](https://en.wikipedia.org/wiki/Data_access_object) (DAOs) to fetch the necessary data:
-'''java
+```java
 public Entity find(Object id, boolean optional) {
     Entity result = em.find(entityClass, id);
     if (result == null && !optional) {
@@ -58,16 +58,16 @@ public Entity find(Object id, boolean optional) {
         return result;
     }
 }
-'''
+```
 (/src/main/java/de/unisaarland/swan/dao/BaseEntityDAO.java)
 
 Finally, the data access layer builds on top of the [Java Persistence API](https://en.wikipedia.org/wiki/Java_Persistence_API), which models
 the entities within SWAN and stores them in a database. The database entries can then be accessed by [JPQL queries](https://en.wikipedia.org/wiki/Java_Persistence_Query_Language) such as this:
-'''java
+```java
 @NamedQuery(
     name = Project.QUERY_FIND_ALL_PROJECT_NAMES,
     query = "SELECT p.name " +
             "FROM Project p"
 )
-'''
+```
 (/src/main/java/de/unisaarland/swan/entities/Project.java)
