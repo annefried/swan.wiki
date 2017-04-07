@@ -71,3 +71,5 @@ the entities within SWAN and stores them in a database. The database entries can
 )
 ```
 (/src/main/java/de/unisaarland/swan/entities/Project.java)
+
+The backend code is located at /src/main/java/de/unisaarland/.
