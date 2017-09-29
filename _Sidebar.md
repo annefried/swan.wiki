@@ -5,8 +5,8 @@
 * [Testing setup](/annefried/swan/wiki/Testing-setup)
 * [Internal structure](/annefried/swan/wiki/SWAN's-internal-structure)
     * [Frontend](/annefried/swan/wiki/Frontend)
-    * Requests (/annefried/swan/wiki/Requests)
-    * Backend (/annefried/swan/wiki/Backend)
+    * [Requests](/annefried/swan/wiki/Requests)
+    * [Backend](/annefried/swan/wiki/Backend)
 
 ## Users
 * [Annotation editor](/annefried/swan/wiki/Annotation-Editor)
