@@ -1,4 +1,4 @@
-![SWAN](/annefried/swan/images/swan_logo_black.png)
+![SWAN](/annefried/swan/wiki/images/swan_logo_black.png)
 
 ## Developers
 * [Setup instructions](/annefried/swan/wiki/Development-setup)
