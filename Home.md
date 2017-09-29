@@ -4,7 +4,7 @@ This Wiki contains information on how to setup and use SWAN, for users, admins a
 ## Getting started
 
 ### Information for users (annotators & project managers)
-* How to use the [annotation editor](/annefried/swan/wiki/Editor)
+* How to use the [annotation editor](/annefried/swan/wiki/Annotation-Editor)
 * How to manage your [projects](/annefried/swan/wiki/Projects)
 * How to manage your [annotation schemes](/annefried/swan/wiki/Annotation-schemes)
 
