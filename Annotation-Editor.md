@@ -1,4 +1,3 @@
-## Annotation Editor
 The annotation editor is the heart of SWAN. After the annotators have logged in to the system, they can see the projects which they were assigned as well as the annotation progress: how many documents does the project contain and how many of them are already annotated. Click to the "+" button on the left-hand side expands the list of documents that belong to the project. With the button "Edit" on the right-hand side, one can open a document and annotate it according to the annotation scheme for the corresponding project. After finishing the annotation, annotators can mark the document as "completed" by checking the checkbox at the top of the document.
 
 ### How to create annotations and links
