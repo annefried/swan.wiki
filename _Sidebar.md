@@ -1,4 +1,5 @@
-# SWAN
+![SWAN](swan_logo_black.png =100x)
+
 ## Developers
 * [Setup instructions](/annefried/swan/wiki/Development-setup)
 * [Manipulating the database](/annefried/swan/wiki/Manipulating-the-database)
