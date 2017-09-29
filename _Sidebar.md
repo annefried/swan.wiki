@@ -4,9 +4,9 @@
 * [Manipulating the database](/annefried/swan/wiki/Manipulating-the-database)
 * [Testing setup](/annefried/swan/wiki/Testing-setup)
 * [Internal structure](/annefried/swan/wiki/SWAN's-internal-structure)
-    * Frontend
-    * Requests
-    * Backend
+    * [Frontend](/annefried/swan/wiki/Frontend)
+    * Requests (/annefried/swan/wiki/Requests)
+    * Backend (/annefried/swan/wiki/Backend)
 
 ## Users
 * [Annotation editor](/annefried/swan/wiki/Annotation-Editor)
