@@ -5,6 +5,7 @@
 * [Testing setup](/annefried/swan/wiki/Testing-setup)
 * [Internal structure](/annefried/swan/wiki/SWAN's-internal-structure)
     * Frontend
+    * Requests
     * Backend
 
 ## Users
