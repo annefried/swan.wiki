@@ -6,13 +6,13 @@ This page gives an overview of the schemes existing in the database. You can get
 [[images/schemes.png]]
 
 
-# Scheme builder
+## Scheme builder
 With the scheme builder you can modify a new scheme from already uploaded schemes or upload a scheme and modify it.
 
 [[images/schemebuilder.png]]
 
 
-# Format
+## Format
 There are two supported file formats: JSON and XML. They follow the this structure:
 
 **JSON**:
