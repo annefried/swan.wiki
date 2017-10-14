@@ -7,9 +7,10 @@ This page gives an overview of the schemes existing in the database. You can get
 
 
 ## Scheme builder
-With the scheme builder you can modify a new scheme from already uploaded schemes or upload a scheme and modify it.
+With the scheme builder you can create new schemes from scratch or take an existing scheme from either the database or a file and modify it.
 
-[[images/schemebuilder.png]]
+[[images/schemebuilder1.png]]
+[[images/schemebuilder2.png]]
 
 
 ## Format
