@@ -3,7 +3,7 @@
 In SWAN, projects are a collection of documents. Documents are single text documents and can be uploaded in the .txt format. You can assign several annotators to a project. A project may also have more than one project manager. Annotators only see the projects they have been assigned to, project managers see all the projects which they manage, and admin users have access to everything.
 
 ## Manage Your Projects
-[[images/pe_admin.png]]
+[[images/projectView.png]]
 
 In the project section you can create, delete or edit projects. The progress bars show the current status of the project depending on the amount of assigned annotators and documents. By clicking the scheme symbol, you can view the scheme assigned with a project. Currently, you cannot modify the scheme of existing projects. If you absolutely need to make a change, go to the Scheme builder, create a copy of the scheme, make your changes, save the scheme and create a new project with the new scheme. (This might be changed in a future release.)
 
