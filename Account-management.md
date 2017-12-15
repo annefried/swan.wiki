@@ -1,5 +1,3 @@
-Information about account management goes here.
-
 ## Admins
 Admins can create new admin, project manager and annotator users by choosing "+User" at the bottom of the "User accounts" page. They can also reset the passwords of existing users by clicking on the pen icon for the user in question.
 
