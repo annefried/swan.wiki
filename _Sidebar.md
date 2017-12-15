@@ -1,4 +1,10 @@
-![SWAN](/annefried/swan/wiki/images/swan_logo_black.png)
+[![SWAN](/annefried/swan/wiki/images/swan_logo_black.png)](/annefried/swan/wiki/)
+
+## Users
+* [Projects view](/annefried/swan/wiki/Projects)
+* [Account management](/annefried/swan/wiki/Account-management)
+* [Annotation editor](/annefried/swan/wiki/Annotation-Editor)
+* [Annotation schemes](/annefried/swan/wiki/Annotation-schemes)
 
 ## Developers
 * [Setup instructions](/annefried/swan/wiki/Development-setup)
@@ -8,8 +14,3 @@
     * [Frontend](/annefried/swan/wiki/Frontend)
     * [Requests](/annefried/swan/wiki/Requests)
     * [Backend](/annefried/swan/wiki/Backend)
-
-## Users
-* [Annotation editor](/annefried/swan/wiki/Annotation-Editor)
-* [Annotation schemes](/annefried/swan/wiki/Annotation-schemes)
-* [Projects](/annefried/swan/wiki/Projects)
